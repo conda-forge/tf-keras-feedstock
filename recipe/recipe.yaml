@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.21.0"
+  version: "2.22.0"
 
 package:
   name: tf-keras
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/t/tf-keras/tf_keras-${{ version }}.tar.gz
-    sha256: f9af0f2546cd5532de0fae7a481f34a1ca2253737d4cd1000f6b713dc733f770
+    sha256: 6f7fddb64358ddd7cdd0f68cdfdf7f0882c43fc89857169b2e4220c9ae2f8be2
   - url: https://raw.githubusercontent.com/keras-team/tf-keras/master/LICENSE
     sha256: 58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
     file_name: LICENSE
