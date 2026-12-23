@@ -26,7 +26,7 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - tensorflow <2.22,>=2.21
+    - tensorflow <2.23,>=2.22
 
 tests:
   - python:
